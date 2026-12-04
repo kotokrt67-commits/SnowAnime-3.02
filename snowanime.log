@@ -1,0 +1,69 @@
+﻿2026-12-04T12:08:17  mouse hook ok hwnd=134355
+2026-12-04T12:46:27  mouse hook ok hwnd=28183665
+2026-12-04T12:46:36  mouse hook ok hwnd=431623251
+2026-12-04T13:13:18  mouse hook ok hwnd=548670659
+2026-12-04T13:20:17  mouse hook ok hwnd=986555
+2026-12-04T17:25:34  mouse hook ok hwnd=71568751
+2026-12-04T17:51:45  mouse hook ok hwnd=877727431
+2026-12-04T17:52:35  mouse hook ok hwnd=2559129
+2026-12-04T18:18:08  mouse hook ok hwnd=96275289
+2026-12-04T18:24:47  mouse hook ok hwnd=99551897
+2026-12-04T18:32:42  mouse hook ok hwnd=143788793
+2026-12-04T18:32:45  mouse hook ok hwnd=603260743
+2026-12-04T18:32:48  mouse hook ok hwnd=453970199
+2026-12-04T18:33:15  mouse hook ok hwnd=1129122305
+2026-12-04T18:33:32  mouse hook ok hwnd=552012491
+2026-12-04T18:33:44  mouse hook ok hwnd=14812387
+2026-12-04T18:34:19  mouse hook ok hwnd=511183795
+2026-12-04T18:34:51  mouse hook ok hwnd=388825539
+2026-12-04T18:35:17  mouse hook ok hwnd=442239721
+2026-12-04T18:35:50  mouse hook ok hwnd=113445285
+2026-12-04T18:37:09  mouse hook ok hwnd=474090113
+2026-12-04T18:38:24  mouse hook ok hwnd=313722381
+2026-12-04T18:38:39  mouse hook ok hwnd=437191567
+2026-12-04T18:49:44  mouse hook ok hwnd=950537423
+2026-12-04T19:13:00  mouse hook ok hwnd=63901377
+2026-12-04T19:19:54  mouse hook ok hwnd=75366733
+2026-12-04T19:29:10  mouse hook ok hwnd=460523135
+2026-12-04T19:41:07  mouse hook ok hwnd=1207832171
+2026-12-04T19:41:15  mouse hook ok hwnd=803408281
+2026-12-04T20:17:32  mouse hook ok hwnd=1290471793
+2026-12-04T20:36:58  mouse hook ok hwnd=129370747
+2026-12-04T20:39:59  mouse hook ok hwnd=570297059
+2026-12-04T20:51:02  mouse hook ok hwnd=1217531497
+2026-12-04T20:52:38  selftest: shelves=3 | plug pull: before=True after=False | plug back: True | track=window baseY=92 winY=92 | 
+2026-12-04T21:09:42  mouse hook ok hwnd=1609828005
+2026-12-04T21:55:18  mouse hook ok hwnd=641991107
+2026-12-04T21:58:32  mouse hook ok hwnd=89459703
+2026-12-04T22:01:18  mouse hook ok hwnd=451545925
+2026-12-04T22:03:40  mouse hook ok hwnd=670436251
+2026-12-04T22:14:02  mouse hook ok hwnd=91885077
+2026-12-04T22:17:34  mouse hook ok hwnd=622593951
+2026-12-04T22:21:26  mouse hook ok hwnd=1029180031
+2026-12-04T22:24:34  mouse hook ok hwnd=283511635
+2026-12-04T22:24:46  mouse hook ok hwnd=502531865
+2026-12-04T22:28:36  mouse hook ok hwnd=1746602243
+2026-12-04T22:32:35  mouse hook ok hwnd=1237322077
+2026-12-04T23:02:56  mouse hook ok hwnd=311691165
+2026-12-04T23:03:02  ya: {"img":"","n":0,"txt":""}
+2026-12-04T23:04:57  ya: {"img":"","n":0,"txt":""}
+2026-12-04T23:07:20  ya: {"img":"","n":0,"txt":""}
+2026-12-04T23:10:16  mouse hook ok hwnd=801048537
+2026-12-04T23:10:28  ya: {"img":"","n":0,"txt":""}
+2026-12-04T23:15:30  mouse hook ok hwnd=1011485137
+2026-12-04T23:15:35  mouse hook ok hwnd=584911461
+2026-12-04T23:16:59  mouse hook ok hwnd=173475573
+2026-12-04T23:30:07  mouse hook ok hwnd=153160559
+2026-12-04T23:39:53  mouse hook ok hwnd=1425869295
+2026-12-04T23:45:34  mouse hook ok hwnd=1048381941
+2026-12-04T23:45:39  ya: {"img":"","n":0,"txt":""}
+2026-12-05T00:12:02  mouse hook ok hwnd=958073941
+2026-12-05T00:12:09  ya: {"img":"","n":0,"txt":""}
+2026-12-05T00:14:20  mouse hook ok hwnd=322306187
+2026-12-05T00:14:30  ya: {"img":"","lk":0,"n":0,"txt":""}
+2026-12-05T00:14:35  ya: {"img":"","lk":0,"n":0,"txt":""}
+2026-12-05T00:24:02  mouse hook ok hwnd=772800643
+2026-12-05T00:24:32  mouse hook ok hwnd=1197803623
+2026-12-05T00:25:38  ya: {"img":"","lk":0,"n":0,"txt":""}
+2026-12-05T00:44:22  mouse hook ok hwnd=1458507413
+2026-12-05T00:45:16  mouse hook ok hwnd=1197936419
